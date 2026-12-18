@@ -1,0 +1,49 @@
+{
+  "scenarios": [
+    {
+      "name": "SAI unilateral, big and fast",
+      "method": "sai",
+      "forcing_wm2": 2.0,
+      "years": 40,
+      "ghg": "high",
+      "governance": "unilateral",
+      "monitoring": 3
+    },
+    {
+      "name": "SAI treaty, modest and watched",
+      "method": "sai",
+      "forcing_wm2": 0.8,
+      "years": 25,
+      "ghg": "medium",
+      "governance": "treaty",
+      "monitoring": 9
+    },
+    {
+      "name": "Marine cloud brightening, regional",
+      "method": "mcb",
+      "forcing_wm2": 0.6,
+      "years": 15,
+      "ghg": "medium",
+      "governance": "treaty",
+      "monitoring": 7
+    },
+    {
+      "name": "Cirrus thinning pilot",
+      "method": "cirrus",
+      "forcing_wm2": 0.4,
+      "years": 10,
+      "ghg": "low",
+      "governance": "treaty",
+      "monitoring": 8
+    },
+    {
+      "name": "Space shades, century scale",
+      "method": "shades",
+      "forcing_wm2": 1.5,
+      "years": 80,
+      "ghg": "high",
+      "governance": "none",
+      "monitoring": 5
+    }
+  ]
+}
